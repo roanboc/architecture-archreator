@@ -16,6 +16,11 @@ strategy layer to judge changes against, and the layers that describe what
 actually ships. The guidance site is part of this product, realizing one of
 its services, not a project of its own.
 
+## Delivery
+
+**Phase: Production.** The method is published and in use; there is no
+prototype scope document and nothing owed.
+
 ## This tree
 
 - **Federation ID:** `PRD_MTD`. This model cites the organization's elements

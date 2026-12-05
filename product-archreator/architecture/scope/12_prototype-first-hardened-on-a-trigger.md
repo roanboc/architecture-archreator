@@ -10,10 +10,14 @@ _[← Scope index](./README.md) · [Model home](../README.md)_
 The owner is about to start a data quality application as a prototype, and
 asked for a way of building one that stays easy to change and test. Two
 applications built on the method had grown heavier than expected. This
-initiative gives a project a declared phase, Prototype, in which it runs at
-a lighter weight and writes down every shortcut it takes; a procedure that
-hardens it when a trigger calls the shortcuts due; and a procedure for a
-spike, the smallest unit of finding out. The method still keeps out of how
+initiative gives every application a declared phase, Prototype or
+Production. In Prototype it runs at a lighter weight and writes down every
+shortcut it takes, with a status; a procedure hardens it when a trigger calls
+the shortcuts due, and the switch to Production is refused while any is still
+owed. A procedure for a spike is the smallest unit of finding out. The phase
+guides solutioning one application: an organization or an enterprise passes
+its own architectural gates and declares none. No date or effort estimate is
+part of any of it. The method still keeps out of how
 software is built: the test budget ships as a default delivery profile that
 the project copies and owns.
 
@@ -46,7 +50,7 @@ corners were safe to cut or when they would come due.
 | Plateau | State |
 | ------- | ----- |
 | **Baseline** (0.9) | Every project runs the full posture from its first change; nothing names a spike; a project with no delivery framework has no guidance on verification |
-| **Target** (0.10) | `AGENTS.md` § Delivery may declare `Phase: Prototype`, with a question and a time box; the prototype keeps one scope document with a change log, a decision log and an owed table; six triggers end it; a spike answers one question and lands only its verdict |
+| **Target** (0.10) | Every Depth 1 project declares `Phase: Prototype`, with its question, or `Phase: Production`, and is asked when it has not; the prototype keeps one scope document with a change log, a decision log and an owed table whose rows carry a status; six triggers end it; `check_model.py` refuses `Production` while a row is `Owed`; a spike answers one question, stops at its evidence and lands only its verdict |
 
 ## Work packages and deliverables
 
@@ -55,40 +59,52 @@ corners were safe to cut or when they would come due.
 - **Deliverables:** `prototype-posture` (rulebook, new);
   `assets/delivery/prototype-profile.md` (new); `align-change-through-layers`
   Steps 1a, 3 and 7 and its hand-offs; `establish-project` Step 1;
-  `write-scope-document`; the scaffold's `AGENTS.md` § Delivery.
-- **Outcome:** a project declares it is learning, runs lighter, and every
-  shortcut has a row.
+  `write-scope-document`; the scaffold's `AGENTS.md` § Delivery, with the
+  Phase line as a placeholder.
+- **Outcome:** every application says which phase it is in, a prototype runs
+  lighter, and every shortcut has a row with a status.
 
 ### WP2 — The spike and the hardening
 
 - **Deliverables:** `run-spike` and `harden-prototype` (procedures, new); the
   process model's `BPROC2.4` and `BPROC2.5`, the focus table and the five
   rulebooks that realize no process.
-- **Outcome:** a question is answered in hours, and a prototype becomes a
-  product by paying what it owed and nothing else.
+- **Outcome:** a question is answered with the least code that settles it,
+  and a prototype becomes a product by settling what it owed and nothing
+  else.
 
-### WP3 — The method's documents and these trees
+### WP3 — The control on leaving a prototype
+
+- **Deliverables:** `check_model.py` checks a Depth 1 project declares a
+  phase, a Depth 2 or 3 project declares none, and a project in Production
+  holds no `Owed` row and no settled row without its where or why; seven
+  tests; the copy of the validator in this repository; `docs/migrating.md`
+  § Every application declares its phase.
+- **Outcome:** the switch to production cannot land with a shortcut nobody
+  settled on record.
+
+### WP4 — The method's documents and these trees
 
 - **Deliverables:** `docs/method.md` § A prototype first, hardened on a
   trigger; `docs/adopting.md` § Pairing it with a delivery framework; the
   skill counts in the catalogue, `docs/skill-format.md`, the guidance site
   and both repositories' `AGENTS.md`; the plugin manifests at 0.10.0; the
-  elements named in the alignment table.
+  elements named in the alignment table; this tree's `AGENTS.md` declaring
+  `Production`.
 - **Outcome:** both models count the corpus as it ships.
 
 ## In scope / out of scope
 
 | In scope | Out of scope (gaps, candidate future work) |
 | -------- | ------------------------------------------- |
-| The phase, its scope document, its triggers, and the default profile | A validator check that a prototype's scope document carries its three tables |
-| The spike and the hardening procedures | A prototype phase for a Depth 2 or 3 model; the posture is written for an application |
+| The phase, its scope document, its triggers, and the default profile | A validator check that a prototype's scope document carries its change and decision logs |
+| The spike and the hardening procedures, and the control on the switch to production | A phase for a Depth 2 or 3 model, deliberately: an organization or an enterprise has its own architectural gates |
 | Keeping the delivery framework the project's, by shipping the profile as an asset | Generating the owed table from the code — skipped tests, hard-coded values |
 
 ## Gap notes
 
-- **Nothing checks the owed table.** The posture's price is a row per
-  shortcut, and only the agent's discipline writes it. A check that a
-  prototype's scope document carries the table is cheap; whether every
-  shortcut has a row is not checkable.
+- **Nothing checks that every shortcut has a row.** The validator holds the
+  rows that exist — no `Owed` row survives the switch to production — but a
+  shortcut nobody wrote down is invisible to it.
 - **The posture is untried.** The data quality prototype is its first use;
   its retrospective is where the triggers and the budget are tested.
