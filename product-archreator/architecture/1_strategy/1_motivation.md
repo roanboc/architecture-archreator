@@ -69,6 +69,7 @@ flowchart LR
   a2>"⌕ An agent cannot tell a deleted element from a live one [ASM2]"]:::assessment
   a7>"⌕ An unconfirmed element looks exactly like a confirmed one [ASM7]"]:::assessment
   a8>"⌕ A claim outlives the conversation it came from [ASM8]"]:::assessment
+  a9>"⌕ The method weighs the same on a question as on a product [ASM9]"]:::assessment
 
   d1{{"✳ Agents build faster than anyone can specify [DRV1]"}}:::driver
   d2{{"✳ The context an agent needs is not written down [DRV2]"}}:::driver
@@ -81,6 +82,7 @@ flowchart LR
 
   a1 -->|evidences| d1
   a6 -->|evidences| d1
+  a9 -->|evidences| d1
   a3 -->|evidences| d2
   a4 -->|evidences| d2
   a5 -->|evidences| d2
@@ -97,7 +99,7 @@ flowchart LR
   classDef parent fill:#ede4f8,stroke:#6f4bb2,color:#333,stroke-dasharray: 4 3
 ```
 
-Eight assessments narrow to three drivers, and two of the three sharpen the
+Nine assessments narrow to three drivers, and two of the three sharpen the
 same driver of the organization's. What the organization calls knowledge
 decaying splits into two failures, context that was never written and
 context that stopped being true, and they need different machinery.
@@ -118,6 +120,7 @@ context that stopped being true, and they need different machinery.
 | `ASM6` | Nothing says which change matters more than another, so the method can judge coherence but never priority |
 | `ASM7` | An unconfirmed element looks exactly like a confirmed one on the page |
 | `ASM8` | A claim outlives the conversation it came from, and eighteen months later nobody can say why the model says so |
+| `ASM9` | **The method weighs the same on a question as on a product**: a project still finding out whether it is worth building pays for a full model, a scope document per change and a production test suite, and slows down before anyone has looked at it. Two applications built on the method grew test suites as large as their code before their first users |
 
 ## Goals and outcomes
 
@@ -130,6 +133,7 @@ flowchart LR
   g5("◎ The model reaches people who never open the repository [G5]"):::goal
   g6("◎ The model says where the subject is going [G6]"):::goal
   g7("◎ What the model is worth is written on the model [G7]"):::goal
+  g8("◎ A project learns before it pays for permanence [G8]"):::goal
 
   subgraph org["ORG — the organization's seven goals"]
     o1("◎ The problem is understood before it is answered [ORG.G1]"):::parent
@@ -148,6 +152,7 @@ flowchart LR
   g5 -->|serves| o3
   g6 -->|serves| o5
   g7 -->|serves| o1
+  g8 -->|serves| o5
 
   classDef goal fill:#c6aae9,stroke:#6f4bb2,color:#333
   classDef parent fill:#ede4f8,stroke:#6f4bb2,color:#333,stroke-dasharray: 4 3
@@ -167,6 +172,7 @@ or a link is missing is still to be settled.
 | `G5` | **The model reaches the people who never open the repository**: a portal generated on request, the whole model on one page in its own words, a brief for one question, a PDF of one brief converted by the agent | assessment `ASM3` | The stock portal configuration, the overview generator and the brief generator; nothing published lives in the repository |
 | `G6` | **The model says where the subject is going, not only where it is**: target plateaus, a derived gap register, a sequence, confirmed as direction | assessment `ASM6` | The transition-planning skill |
 | `G7` | **What the model is worth is written on the model**: a status glyph on every defining document, provenance beside every draft claim | assessments `ASM7`, `ASM8` | The draft-catalogue discipline and its validator |
+| `G8` | **A project learns before it pays for permanence**: a prototype names its question, runs on a lighter model and a small test budget, writes down every shortcut, and pays it when a trigger calls it due | assessment `ASM9` | The prototype posture, the spike and the hardening procedure, and the default delivery profile |
 
 | ID | Outcome | Checked by | Mechanical? |
 | -- | ------- | ---------- | ----------- |

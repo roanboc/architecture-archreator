@@ -4,7 +4,7 @@ This repository holds **the worked models**: archreator applied to real
 subjects, so that a prospective adopter can read a filled-in model rather than
 an empty scaffold. The method itself is the sibling repository
 [`archreator`](https://github.com/roanboc/archreator): skills, scaffold and
-docs there, models here. The models run on method **0.9**.
+docs there, models here. The models run on method **0.10**.
 
 This is the one guide for the whole repository. Each tree carries its own
 `AGENTS.md` with only what is the tree's, its subject and its declared depth,
@@ -122,7 +122,7 @@ cached, and every run parses the Markdown fresh.
 - The skills come from the [archreator](https://github.com/roanboc/archreator)
   plugin, enabled in [`.claude/settings.json`](./.claude/settings.json). Three
   surface on their own — `align-change-through-layers`,
-  `architecture-document-style`, `document-style`. The other fourteen are out
+  `architecture-document-style`, `document-style`. The other seventeen are out
   of the agent's listing: a person invokes one as `/archreator:<skill>`, and
   the agent reaches one by reading `<corpus>/<skill>/SKILL.md` — never by
   selecting it, because it cannot see one.
