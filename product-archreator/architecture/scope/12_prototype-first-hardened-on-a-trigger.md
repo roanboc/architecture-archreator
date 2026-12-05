@@ -26,10 +26,10 @@ the project copies and owns.
 | Layer | Impact | Confirmed |
 | ----- | ------ | --------- |
 | 0_business-design | No change | — |
-| 1_strategy | `ASM9` added, evidencing `DRV1`: the method weighs the same on a question as on a product. `G8` added against it, serving `ORG.G5`: a project learns before it pays for permanence | Not yet |
-| 2_business | `BSVC1` restated: change alignment runs lighter while a project declares it is still learning, and a spike may come first | Not yet |
-| 3_information | `DOBJ1.1` counts twenty skills and the templates they emit | Not yet |
-| 4_application | `ACMP1` counts twenty skills, five rulebooks and the default prototype profile; seventeen invoked by name | Not yet |
+| 1_strategy | `ASM9` added, evidencing `DRV1`: the method weighs the same on a question as on a product. `G8` added against it, serving `ORG.G5`: a project learns before it pays for permanence | By the owner, in conversation, 2026-12-05 |
+| 2_business | `BSVC1` restated: change alignment runs lighter while a project declares it is still learning, and a spike may come first | By the owner, in conversation, 2026-12-05 |
+| 3_information | `DOBJ1.1` counts twenty skills and the templates they emit | By the owner, in conversation, 2026-12-05 |
+| 4_application | `ACMP1` counts twenty skills, five rulebooks and the default prototype profile; seventeen invoked by name | By the owner, in conversation, 2026-12-05 |
 | 5_technology | No change | — |
 
 ## What the evidence said
