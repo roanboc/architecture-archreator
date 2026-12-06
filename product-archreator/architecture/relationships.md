@@ -18,6 +18,7 @@ Every relationship of this model, declared once: the source element, the target,
 | `ASM6` | `DRV1` | evidences |  |
 | `ASM7` | `DRV3` | evidences |  |
 | `ASM8` | `DRV3` | evidences |  |
+| `ASM9` | `DRV1` | evidences |  |
 | `DRV1` | `ORG.DRV5` | sharpens |  |
 | `DRV1` | `STK1` | pressing on |  |
 | `DRV1` | `STK3` | pressing on |  |
@@ -44,6 +45,8 @@ Every relationship of this model, declared once: the source element, the target,
 | `G7` | `ASM7` | against |  |
 | `G7` | `ASM8` | against |  |
 | `G7` | `ORG.G1` | serves |  |
+| `G8` | `ASM9` | against |  |
+| `G8` | `ORG.G5` | serves |  |
 | `STK1` | `ORG.CS1` | refines |  |
 | `STK1` | `ORG.CS3` | refines |  |
 | `STK2` | `ORG.CS1` | refines |  |

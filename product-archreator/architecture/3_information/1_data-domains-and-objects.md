@@ -42,7 +42,7 @@ flowchart TB
 
 | ID | Object | Is | Classification |
 | -- | ------ | -- | -------------- |
-| `DOBJ1.1` | The skill corpus | Seventeen skills and their references, one Markdown file each | Public |
+| `DOBJ1.1` | The skill corpus | Twenty skills and their references, one Markdown file each, and the templates they emit | Public |
 | `DOBJ1.2` | The process model | The macro processes and their level-2 children, beside the skills that realize them | Public |
 | `DOBJ1.3` | The scaffold and assets | The thirteen files a project starts with, and the templates emitted when a skill first has content for them | Public |
 | `DOBJ2.1` | Layer documents | The model proper: catalogues, diagrams and the relationship catalogue, each document declaring how far it is validated | The project's call |
