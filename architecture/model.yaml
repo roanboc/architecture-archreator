@@ -24,9 +24,9 @@ organisation:
       rules_out: A modelling tool, a wiki or a database as the place where it is true, and any copy that could go stale.
       was: P2
     - id: better-language
-      name: Better language, never simpler language
-      says: Established concepts with defined relationships, explained the first time.
-      rules_out: Hiding the model from the owner to spare them.
+      name: "Plain words, with the established name beside them"
+      says: "The owner reads the whole model and can say yes to it. An architect finds the names they know."
+      rules_out: "A word that has to be looked up before somebody can say yes, and hiding a part of the model to spare them."
       was: P3
     - id: a-design-has-to-deliver
       name: A design that delivers nothing is a cost
@@ -181,7 +181,7 @@ products:
     partners: [model-providers, code-host]
     terms: "Free and open source, under the MIT licence."
     goals: [understood-before-answered, the-design-gets-built, one-source-that-stays, quality-without-experts, a-turn-keeps-the-work, cheaper-over-time, people-learn-too]
-    model: product-archreator/architecture/README.md
+    model: "https://github.com/roanboc/archreator/tree/main/architecture"
     was: PROD1
   - id: consulting
     name: Consulting
