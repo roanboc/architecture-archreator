@@ -1,25 +1,5 @@
-# Python bytecode from running the checks in scripts/.
-__pycache__/
-*.pyc
-
-# Personal, machine-local Claude Code settings — never shared.
-# Project-scoped settings (.claude/settings.json) ARE committed.
-.claude/settings.local.json
-
-# The skill corpus, when a host that loaded no plugin needs it on disk.
-# install_skills.py --repo writes it; it is a local installation of the
-# method, not a copy of the method kept in this repository.
-.agents/
-
-# Everything the method generates — briefs, the portal configuration and
-# whatever it builds. Regenerated fresh on every run; a copy in the history
-# is a copy that can go stale.
+# What the tool makes from the model. Made again whenever somebody asks for it
 .archreator/
 
-# model.json, written by the plugin's model.py export for a consumer that
-# cannot read Markdown. Same rule: derived, never committed.
-.model/
-
-# Where the pre-0.2 tooling staged its portal and PDF. Nothing writes it any
-# more; ignored so a stale local copy never lands in history.
-.docs/
+# Settings of one person's own machine
+.claude/settings.local.json
