@@ -1,0 +1,278 @@
+# The organisation that publishes ArChreator: one person and a method.
+
+organisation:
+  id: behind-archreator
+  name: The organisation behind ArChreator
+  says: One person and a method. The method is given away, and the person helps some businesses use it.
+  repository: {url: "https://github.com/roanboc/architecture-archreator", branch: main}
+  need:
+    says: AI can build anything, and still cannot know what somebody meant.
+    because:
+      - says: AI can do the work now, and the discipline did not come with it.
+        found: A person is the framework, and holds it together by hand.
+      - says: People let AI think for them, and end up understanding their own business less than before.
+        found: Nobody calls it a pain, because it does not hurt while it happens.
+  principles:
+    - id: people-decide-what-the-business-is
+      name: People decide what the business is, and AI assists
+      says: What a change claims is true once a person confirmed it.
+      rules_out: An agent that decides what the business is, and the easy way of letting AI think.
+      was: P1
+    - id: all-of-it-as-text
+      name: All of it is in the repository, as text
+      says: The model, the method, the decisions and who confirmed them.
+      rules_out: A modelling tool, a wiki or a database as the place where it is true, and any copy that could go stale.
+      was: P2
+    - id: better-language
+      name: Better language, never simpler language
+      says: Established concepts with defined relationships, explained the first time.
+      rules_out: Hiding the model from the owner to spare them.
+      was: P3
+    - id: a-design-has-to-deliver
+      name: A design that delivers nothing is a cost
+      says: Everything in the model earns its place by leading to a result.
+      rules_out: Documents as the thing delivered, and modelling a wish that nobody committed to.
+      was: P4
+    - id: less-and-well-done
+      name: Less, and well done, is more
+      says: Merge before you list. In doubt, stop one level earlier.
+      rules_out: A catalogue that nobody can hold in their head.
+      was: P5
+    - id: generic-by-design
+      name: Generic by design, one platform at a time
+      says: The method can be carried anywhere. What packs it for one platform can be thrown away.
+      rules_out: A method that works with one provider only.
+      was: P6
+    - id: priced-at-cost
+      name: Priced at what it costs to run
+      says: Even when many use it, the price stays close to the cost.
+      rules_out: A price set by what it is worth to the customer.
+      was: P7
+    - id: interrupt-only-when-needed
+      name: Interrupt only for what a person alone can settle
+      says: Ask when the answer changes what is built now and nothing written settles it. Decide the rest, and say so.
+      rules_out: A question about something that does not exist yet, and making somebody learn the method to answer one.
+      was: P8
+  leaves_out:
+    - What the method does for the people who use it. ArChreator has a model of its own.
+    - A portal on the web that does what the consulting does. It waits until the method has proven itself.
+  next:
+    - id: agents-help-with-clients
+      name: An AI agent carries part of the work with clients
+      says: The knowledge of one person reaches a client without all of that person's hours.
+      goals: quality-without-experts
+      waits_for: A way to run discovery with a business that does not need the maintainer in the room.
+      was: COA1
+
+goals:
+  - id: understood-before-answered
+    name: The problem is understood before it is answered
+    says: Designing is how the understanding happens, not a record of it.
+    shown_by: The documents go in front of the business as they are, with no second set of slides. That gaps come up early is seen, and nobody records it.
+    was: [G1, OUT1, OUT2, VAL1]
+  - id: the-design-gets-built
+    name: What was designed is what gets built
+    says: The meaning is carried into the building, not told again.
+    shown_by: The work on a piece of software names the change and the parts it builds.
+    was: [G2, OUT3, VAL2]
+  - id: one-source-that-stays
+    name: One shared source that outlives the people
+    says: Nobody explains it again to each new person or agent, and nobody takes it with them when they leave.
+    shown_by: A new person or agent works from the model instead of being briefed.
+    was: [G3, OUT4, VAL3]
+  - id: quality-without-experts
+    name: Good architecture without scarce experts
+    says: The skill comes from the method, not from years of experience or a large budget.
+    unsure: Nothing shows it yet. Only people who take up the method without knowing the maintainer could.
+    was: [G4, OUT5, VAL4]
+  - id: a-turn-keeps-the-work
+    name: A change of direction does not throw the work away
+    says: It changes what it reaches, and leaves the rest standing.
+    shown_by: The record of a change says which parts it did not touch.
+    was: [G5, OUT6, VAL5]
+  - id: people-learn-too
+    name: People understand their business better while AI builds
+    says: The person knows more after the work than before it. It is held for its own sake, not because a customer asked.
+    unsure: Nothing measures it, and it is what the organisation exists for.
+    was: G6
+  - id: cheaper-over-time
+    name: Cheaper to run the longer it runs
+    says: The model limits what an agent has to read, so a change costs less as the software grows.
+    unsure: It has to be measured in real use before anybody repeats it.
+    was: [G7, OUT7]
+
+people:
+  - id: independent-builder
+    name: Independent builder
+    says: Builds an app, a tool or a business with a coding agent, and has no background in architecture.
+    jobs:
+      - Understand the problem before answering it
+      - Turn that into something that works, by building it with an agent
+      - Get good architecture without years of experience or somebody expensive
+    pains:
+      - {says: "AI does the work in pieces, and I am the one who holds it together.", relief: "The skills, the model and my own yes work as one thing."}
+      - {says: "The larger it gets, the more each question costs, because the agent reads all of it again.", relief: "The model says where to look. That it costs less has still to be measured."}
+      - {says: "An architect costs more than I can pay.", relief: "My own agent does that work, for the price of its subscription."}
+    gains:
+      - {says: "Speed with structure, whatever my experience.", by: The method carries the skill.}
+      - {says: Building straight from the design., by: "A confirmed design becomes work that a tool can build from, and its principles go along."}
+    was: [CS1, STK1]
+  - id: enterprise-architect
+    name: Enterprise architect
+    says: "Knows the discipline: architects, business analysts, solution designers. Uses the method as leverage."
+    jobs:
+      - Understand the problem before answering it
+      - Turn that into something that works, by building it or by directing others
+      - Keep one source that others can work from
+    pains:
+      - {says: "Design and delivery are two worlds, and the meaning changes at every handover.", relief: "The method does not stop at the design, so nothing is handed over."}
+    gains:
+      - {says: "A shared language that still works when people and agents come and go.", by: "Established concepts, as in ArchiMate."}
+      - {says: "Documents that can go in front of the business without being written again.", by: "Text and pictures made for people to read."}
+    was: [CS2, STK2]
+  - id: business-owner
+    name: Business owner
+    says: Runs a company or is about to start one. Knows it well, and has nothing a builder could work from.
+    jobs:
+      - Understand the problem before answering it
+      - Get it built by directing somebody well
+      - Keep one source that others can work from
+      - Change direction without losing what was designed
+    pains:
+      - {says: "The problem is framed wrongly, and nobody finds out until late.", relief: "Why and for whom are checked against what was decided, before anything is built."}
+      - {says: "What we know is scattered, out of date, or in one head. I explain it again to every new builder.", relief: "One model, in one place, where everything names what does it."}
+    gains:
+      - {says: Understanding my own business wider and deeper., by: Questions that test the business instead of recording it.}
+      - {says: "Changes of direction that cost less.", by: The strategy can change without doing the technology again.}
+    was: [CS3, STK3]
+  - id: requester
+    name: The Requester
+    says: The one person who maintains the method, works with clients, and decides on direction and price.
+    was: [ACT1, STK4, ROLE1, ROLE2, ROLE3]
+  - id: ai-agent
+    name: The AI agent
+    says: Drafts, builds and checks, inside what was asked for.
+    ai:
+      alone: ["How to build what was asked for, and the words of it", "What nobody settled, and says so"]
+      never: [What the business is, Whether what it claims is confirmed, Whether its own work is let in, What anything costs]
+      asks: requester
+    was: ACT2
+
+products:
+  - id: the-open-method
+    name: "ArChreator, the open method"
+    says: The skills, the files a project starts with, the guides and the site.
+    for: [independent-builder, enterprise-architect]
+    services: [the-method, guidance]
+    worth: What people know about their business becomes something an agent can build from.
+    channels:
+      - {name: The public repository, says: They find it as code.}
+      - {name: The site, says: Also where somebody looks at it before taking it up.}
+      - {name: The plugin marketplace, says: It reaches people who already work with an agent.}
+    kept_by: On their own. Each person who uses it costs almost nothing.
+    income:
+      - {says: "What people learn from real use, which makes the method better."}
+      - {says: People who build better things with AI and understand their own business more. It is why the organisation exists.}
+    costs:
+      - {says: "The Requester's time.", main: yes}
+      - {says: "The AI the Requester uses. Everybody else pays for their own."}
+      - {says: "The repository and the site, which are free at this size."}
+    takes: ["The Requester's knowledge and time, which limits everything", "The method itself, and its site"]
+    partners: [model-providers, code-host]
+    terms: "Free and open source, under the MIT licence."
+    goals: [understood-before-answered, the-design-gets-built, one-source-that-stays, quality-without-experts, a-turn-keeps-the-work, cheaper-over-time, people-learn-too]
+    model: product-archreator/architecture/README.md
+    was: PROD1
+  - id: consulting
+    name: Consulting
+    says: "The Requester's time, working with the method."
+    for: business-owner
+    services: advice-in-person
+    worth: Somebody who asks the right questions is in the room.
+    channels:
+      - {name: Word of mouth, says: "Somebody recommends the Requester, or asks directly."}
+    kept_by: "The Requester, in person."
+    income:
+      - {says: "Fees, by the hour.", money: yes}
+    costs:
+      - {says: "The Requester's time, all of what is left.", main: yes}
+    takes: "The Requester's knowledge and time"
+    partners: model-providers
+    limit: The hours of one person.
+    goals: [understood-before-answered, the-design-gets-built]
+    was: PROD2
+
+journey:
+  - {id: reach, name: Find it, says: "Somebody finds the method through a channel, or asks the Requester.", abilities: publishing, was: VS1.1}
+  - {id: frame, name: Frame the problem, says: "Questions draw out the business and test it. The method asks them, or a person does.", abilities: [method-making, client-work], was: VS1.2}
+  - {id: hold, name: Hold it to what was decided, says: "A contradiction, two readings or a missing permission stop it here.", abilities: method-making, was: VS1.3}
+  - {id: model, name: Write it down, says: "What the request settles, in one place and one language.", abilities: method-making, was: VS1.4}
+  - {id: build, name: Build it, says: "From the design, by the person's own agent or with the Requester beside them.", abilities: [method-making, client-work], was: VS1.5}
+  - {id: feed-back, name: Learn from it, says: "Real use shows what the method gets wrong, and the method changes.", abilities: learning-from-use, processes: improve-the-method, was: VS1.6}
+
+abilities:
+  - {id: method-making, name: Method development, says: "Turns the practice of architects into a method that runs and can be checked, and improves it from real use.", goals: [understood-before-answered, the-design-gets-built, one-source-that-stays, quality-without-experts, a-turn-keeps-the-work], was: [CAP1, KA1]}
+  - {id: method-design, name: Method design, says: "How a business is drawn out, how a model is written, and where the work stops, as skills an agent can follow.", part_of: method-making, by: [requester, ai-agent], was: CAP1.1}
+  - {id: method-checking, name: Method checking, says: Keeps the method and the models made with it checkable by a machine., part_of: method-making, by: deliver-the-method, was: CAP1.2}
+  - {id: learning-from-use, name: Learning from use, says: What real use improvises or shows becomes method that anybody can use., part_of: method-making, by: improve-the-method, was: CAP1.3}
+  - {id: publishing, name: Publishing, says: "Makes the method something people can find, learn and install without asking anybody.", goals: quality-without-experts, was: [CAP2, KA2]}
+  - {id: self-service, name: Self-service, says: "Somebody finds it, judges it and installs it alone.", part_of: publishing, by: deliver-the-method, was: CAP2.1}
+  - {id: worked-examples, name: Worked examples, says: A real model to read instead of an empty one., part_of: publishing, by: deliver-the-method, was: CAP2.2}
+  - {id: client-work, name: Client work, says: "Runs discovery and delivery with a client, with the method from end to end.", goals: [understood-before-answered, the-design-gets-built], takes: "The Requester's hours", was: [CAP3, KA3]}
+  - {id: discovery-in-person, name: Discovery with a business, says: "Draws a strategy out of a real business by asking, in person.", part_of: client-work, by: requester, was: CAP3.1}
+  - {id: supervised-delivery, name: Supervised delivery, says: "Builds from the design with an agent, for a client.", part_of: client-work, by: [requester, ai-agent], was: CAP3.2}
+
+services:
+  - {id: the-method, name: "The method, ready to install", says: "Somebody gets it and uses it without asking anybody.", for: [independent-builder, enterprise-architect], goals: [understood-before-answered, the-design-gets-built, one-source-that-stays, quality-without-experts], was: BSVC1}
+  - {id: guidance, name: Guidance and worked examples, says: "How to start, what the method is for, and models to look at.", for: [independent-builder, enterprise-architect, business-owner], goals: quality-without-experts, was: BSVC2}
+  - {id: advice-in-person, name: "Advice and delivery, in person", says: The Requester runs discovery and delivery with the owner., for: business-owner, goals: [understood-before-answered, the-design-gets-built], was: BSVC3}
+
+processes:
+  - id: deliver-the-method
+    name: Deliver the method
+    says: "The agent works out and builds a change, the Requester confirms it and lets it in, and it is published."
+    band: delivery
+    services: [the-method, guidance]
+    starts: The Requester wants something changed, or real use showed something
+    gives: "A method anybody can install, whose documents are still true"
+    owner: requester
+    was: [BPROC1, BPROC1.1, BPROC1.2, BPROC1.3]
+    steps:
+      - {id: work-it-out, name: Work the change out, who: ai-agent, also: requester, data: {thing: change-records, does: creates}}
+      - {id: build-and-check, name: Build it and check it, who: ai-agent, data: {thing: own-model, does: changes}}
+      - {id: confirm, name: Confirm what it claims, who: requester, data: {thing: change-records, does: changes}}
+      - {id: publish, name: Publish it, by: auto, data: {thing: method-content, does: changes}}
+  - id: improve-the-method
+    name: Improve the method
+    says: The Requester and the agent write down what real use showed, and turn it into a change or decide that none is needed.
+    band: improvement
+    starts: A change was finished, or the work with a client
+    gives: "A change to the method, or the decision that none is needed"
+    owner: requester
+    was: [BPROC2, BPROC2.1, BPROC2.2]
+    steps:
+      - {id: capture, name: Write down what the method did not cover, who: ai-agent, also: requester, data: {thing: lessons, does: creates}}
+      - {id: fold-back, name: Turn it into a change, who: requester, also: ai-agent, data: {thing: lessons, does: reads}}
+  - id: work-with-a-client
+    name: Work with a client
+    says: The Requester runs the method with the owner of the business, and adds nothing to it.
+    band: delivery
+    services: advice-in-person
+    starts: A business owner asks for help
+    gives: "A model of the business, and software built from it"
+    owner: requester
+    steps:
+      - {id: draw-it-out, name: Draw the business out, who: requester, also: business-owner, data: {thing: client-model, does: creates}}
+      - {id: build-with-them, name: Build from it, who: ai-agent, also: requester, data: {thing: client-model, does: changes}}
+      - {id: what-it-taught, name: Say what it taught, who: requester, data: {thing: lessons, does: creates}}
+
+data:
+  - {id: client-model, name: "A client's model", says: The architecture that the work with a client builds. It is theirs., kept_in: "The client's own repository. It is pointed to and never copied.", owner: business-owner, class: "The client's call", was: DOBJ1.1}
+  - {id: lessons, name: Lessons from real use, says: "What the method did not cover, from its own changes and from clients.", kept_in: This repository, owner: requester, class: Internal, ties: [{says: come from, to: client-model, ends: [many, many]}, {says: change, to: method-content, ends: [many, many]}], was: DOBJ1.2}
+  - {id: own-model, name: "The organisation's own model", says: "Whom it serves, how it pays, what it can do and how it works.", kept_in: This repository, owner: requester, class: Public, was: [DOBJ2, DOBJ2.1]}
+  - {id: change-records, name: Records of changes, says: "What changed and why, and who confirmed what.", kept_in: This repository, owner: requester, class: Public, ties: [{says: explain, to: own-model, ends: [many, 1]}], was: DOBJ2.2}
+  - {id: method-content, name: The method and its guides, says: What the method is made of., mastered_by: ArChreator, class: Public, was: DOBJ3}
+
+partners:
+  - {id: model-providers, name: AI model providers, says: Give the AI that every product runs on in the end., terms: "A subscription and its conditions of use. Everybody who uses the method holds their own.", instead: Any other provider. The method is text and names none., was: [KP1, CTR1]}
+  - {id: code-host, name: The code host, says: "Keeps the repository, hands out the plugin and serves the site.", terms: "The platform's conditions. Free at this size.", instead: Another host., was: [KP2, CTR2]}
